@@ -17,7 +17,7 @@ PC4	| 20	| 192.168.20.20
 ## Vlan
 <img width="691" height="488" alt="image" src="https://github.com/user-attachments/assets/4216be03-8be0-4d64-abbc-198d31b8495b" />
 
-## Vlan간 핑 테스트
+# Vlan간 핑 테스트
 ## 같은 Vlan
 
 ### PC1 --> PC2
