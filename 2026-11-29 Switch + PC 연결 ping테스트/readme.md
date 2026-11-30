@@ -19,5 +19,7 @@
 ## PC2 -> PC1 ping
 <img width="434" height="82" alt="image" src="https://github.com/user-attachments/assets/d80e985e-6b0d-417b-8dc2-b71d21cf8eaa" />
 
+## 트러블슈팅
+- Cisco Packet Tracer는 `ip add [ip주소]` 명령어로 아이피를 넣지만 GNS3에서는 `ip [ip주소]`를 사용한다.
 
 ---
